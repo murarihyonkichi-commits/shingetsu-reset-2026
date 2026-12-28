@@ -9,7 +9,7 @@
 <meta property="og:description" content="太りにくい身体をつくる、はじめての1日ファスティング講座。12/30（水）20:00〜21:00・Zoom・60分。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://murarihyonkichi-commits.github.io/shingetsu-reset-2026/">
-<meta property="og:image" content="https://murarihyonkichi-commits.github.io/shingetsu-reset-2026/hero-party.jpg">
+<meta property="og:image" content="https://murarihyonkichi-commits.github.io/shingetsu-reset-2026/manga-top.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,6 @@
 
   /* ---------- はじめの画面（写真） ---------- */
   .hero{position:relative;min-height:100svh;color:#fff;overflow:hidden;background:var(--deep)}
-  .hero-bg{position:absolute;inset:0;background:url(hero-party.jpg) 50% 30%/cover no-repeat}
   .hero-bg::after{content:"";position:absolute;inset:0;
     background:linear-gradient(90deg,rgba(28,22,18,.78) 0%,rgba(28,22,18,.45) 45%,rgba(28,22,18,.05) 75%),
                linear-gradient(0deg,rgba(28,22,18,.55) 0%,rgba(28,22,18,0) 40%)}
@@ -134,7 +133,6 @@
 
   /* ---------- 最後 ---------- */
   .final{position:relative;color:#fff;background:var(--deep);overflow:hidden;text-align:center}
-  .final::before{content:"";position:absolute;inset:0;background:url(hero-party.jpg) 50% 40%/cover;opacity:.28}
   .final .wrap{position:relative;z-index:1}
   .final .label{justify-content:center;color:var(--gold2)}
   .final .label::after{display:none}
@@ -163,7 +161,6 @@
   @media (max-width:760px){
     section{padding:88px 0}
     .wrap{padding:0 24px}
-    .hero-bg{background-position:62% 30%}
     .hero-bg::after{background:linear-gradient(180deg,rgba(28,22,18,.7) 0%,rgba(28,22,18,.25) 38%,rgba(28,22,18,.2) 55%,rgba(28,22,18,.78) 100%)}
     .hero-in{padding:11vh 24px 9vh}
     .hero h1{font-size:clamp(28px,8.2vw,40px);letter-spacing:.06em}
@@ -184,39 +181,49 @@
     .list li{font-size:16.5px}
     .lead{font-size:16.5px}
   }
+
+  /* ---------- 漫画 ---------- */
+  .mtop{background:#fef9ec;text-align:center;padding:44px 20px 0;overflow:hidden}
+  .mtop .org{display:inline-block;background:#8a6f4e;color:#fff;font-family:var(--serif);font-size:15px;padding:3px 18px;border-radius:4px}
+  .mtop h1{font-family:var(--serif);font-weight:600;font-size:clamp(28px,9vw,60px);line-height:1.45;letter-spacing:.04em;margin-top:18px}
+  .mtop h1 em{font-style:normal;white-space:nowrap;color:var(--accent)}
+  .mtop .catch{font-family:var(--serif);font-weight:500;font-size:clamp(18px,4.9vw,26px);line-height:1.75;letter-spacing:.04em;margin-top:14px}
+  .mtop .when{font-family:var(--serif);font-size:clamp(17px,4.5vw,21px);line-height:1.9;margin-top:14px;letter-spacing:.03em}
+  .mtop .when b{font-weight:600;font-size:1.6em}
+  .mtop .when span{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:0 16px;margin:4px 5px 0;font-size:.85em;background:#fff}
+  .mtop img{width:min(620px,100% + 40px);max-width:none;margin:0 -20px;display:inline-block;vertical-align:bottom;
+    -webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+  .manga{max-width:620px;margin:0 auto;padding:28px 12px 88px;text-align:center}
+  .manga img{width:100%;height:auto;margin-bottom:14px;border:2px solid #5a463a;border-radius:8px}
+  .manga .btn{margin-top:22px}
+  @media(min-width:660px){.mtop img{-webkit-mask-image:linear-gradient(transparent,#000 14%),linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(transparent,#000 14%),linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-composite:intersect}}
+  @media(max-width:760px){.bar-in{padding:10px 14px;gap:10px}.bar-txt{font-size:13px;letter-spacing:0;white-space:nowrap}.bar a{padding:12px 16px}}
+  .mnote{font-size:12.5px;color:var(--soft)}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="hero-bg" role="img" aria-label="キラキラのドレスを着た女性が、クリスマスツリーの前に立つ後ろ姿"></div>
-  <svg class="sparkle" aria-hidden="true" id="sparkle"></svg>
-  <div class="hero-in">
-    <p class="meta">Online Seminar<span>Zoom ／ 60分</span></p>
-    <p class="org">ご好評につき、再開催</p>
-    <h1>年末年始を、<br>思いきり<em>楽しもう！</em></h1>
-    <div class="rule"></div>
-    <p class="catch">太りにくい身体をつくる、<br>はじめての1日ファスティング講座</p>
-    <div class="offer">
-      <p class="free">12月30日<small>（水）</small></p>
-      <p class="time">20:00 – 21:00</p>
-      <p class="dates"><span>参加費<b>無料</b></span></p>
-    </div>
-  </div>
+<header class="mtop">
+  <p class="org">ご好評につき、再開催</p>
+  <h1>年末年始を、<br>思いきり<em>楽しもう！</em></h1>
+  <p class="catch">太りにくい身体をつくる、<br>はじめての1日ファスティング講座</p>
+  <p class="when"><b>12月30日</b>（水）20:00〜21:00<br><span>Zoom</span><span>参加費 無料</span></p>
+  <img src="manga-top.jpg" alt="わくわくした笑顔の女性のイラスト">
 </header>
 
 <main>
-  <section>
-    <div class="wrap split">
-      <div class="photo fade"><img src="sky-drink.jpg" alt="青空を背景に、グラスに入ったドリンクを持つ手" loading="lazy"></div>
-      <div class="fade">
-        <p class="label">Message</p>
-        <h2>ファスティング、<br>気になるけど、<br>ひとりだと不安。</h2>
-        <p class="lead">「お腹がすいて倒れないかな」「頭が痛くなったらどうしよう」「家族のごはんはどうするの？」――はじめてのファスティングは、わからないことだらけですよね。</p>
-        <p class="lead">忘年会にクリスマス、そしてお正月。食べる機会が続く今こそ、身体をととのえるチャンスです。この講座では、身体を休ませる「1日ファスティング」のやり方と、不安なところを、やさしくお話しします。ひとりで悩まず、まずは気軽に聞きに来てください。</p>
-        <p class="words">身体は、食べたもので作られる。<br>心は、聞いた言葉で作られる。<br><b>未来は、話した言葉で作られる。</b></p>
-      </div>
-    </div>
+  <section class="manga" aria-label="漫画でわかる1日ファスティング講座">
+    <img src="manga-1.jpg" width="1120" height="1400" alt="おせちやお菓子を前にした女性「おいしいけど、食べてばっかり…なんだか、身体が重いなあ」">
+    <img src="manga-2.jpg" width="1120" height="1400" alt="スマホを見る女性「お話を聞くだけでも、いいんだ！これなら、私にもできるかも」">
+    <img src="manga-3.jpg" width="1120" height="1400" alt="お腹に手を当てる女性「お腹がすいて、倒れたりしないかな？」" loading="lazy">
+    <img src="manga-4.jpg" width="1120" height="1400" alt="夜の窓辺の女性「ひとりでやるのは、ちょっと不安だなあ」" loading="lazy">
+    <img src="manga-5.jpg" width="1120" height="1400" alt="パソコンの画面の中の講師ひろちゃん「そのお気持ち、わかります。ひとつずつ、お話ししますね」" loading="lazy">
+    <img src="manga-6.jpg" width="1120" height="1400" alt="1日ファスティングの流れ。準備食、ファスティング、回復食" loading="lazy">
+    <img src="manga-7.jpg" width="1120" height="1400" alt="Zoomで手をあげる女性「聞いてみたら、気持ちが軽くなりました！」" loading="lazy">
+    <img src="manga-8.jpg" width="1120" height="1400" alt="空を見上げて笑う女性と講師。はじめの一歩を、みんなと一緒に。" loading="lazy">
+    <p class="mnote">※漫画の主人公は架空の人物です。</p>
+    <a class="btn" href="https://www.reservestock.jp/events/1212684" target="_blank" rel="noopener">講座に申し込む<svg viewBox="0 0 28 10"><path d="M0 5h27M22 1l5 4-5 4"/></svg></a>
+    <p class="words">身体は、食べたもので作られる。<br>心は、聞いた言葉で作られる。<br><b>未来は、話した言葉で作られる。</b></p>
   </section>
 
   <section class="white">
@@ -328,20 +335,6 @@
 </div>
 
 <script>
-  // 金色の小さな光をまたたかせる
-  const sp = document.getElementById('sparkle');
-  sp.setAttribute('viewBox', '0 0 1000 1000');
-  sp.setAttribute('preserveAspectRatio', 'xMidYMid slice');
-  for (let i = 0; i < 38; i++) {
-    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-    c.setAttribute('cx', (Math.random() * 1000).toFixed(0));
-    c.setAttribute('cy', (Math.random() * 1000).toFixed(0));
-    c.setAttribute('r', (Math.random() * 1.8 + .6).toFixed(1));
-    c.setAttribute('fill', Math.random() < .6 ? '#e9d3a0' : '#ffffff');
-    c.style.animationDelay = (-Math.random() * 4).toFixed(1) + 's';
-    c.style.animationDuration = (3 + Math.random() * 3).toFixed(1) + 's';
-    sp.appendChild(c);
-  }
   // スクロールでふわっと表示
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
   document.querySelectorAll('.fade').forEach(el => io.observe(el));
